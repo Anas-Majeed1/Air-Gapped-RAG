@@ -1,0 +1,61 @@
+# Sample Document
+
+This is a sample document for testing the air-gapped RAG system.
+
+## Section 1: Introduction to RAG
+
+Retrieval Augmented Generation (RAG) is a technique that combines the power of language models with information retrieval systems. RAG first retrieves relevant documents from a knowledge base and then uses those documents as context for generating responses to user queries.
+
+RAG has several benefits:
+1. It grounds LLM responses in factual information
+2. It allows the model to access knowledge beyond its training data
+3. It reduces hallucinations by providing specific context
+4. It enables the model to generate more accurate and informative responses
+
+## Section 2: Air-Gapped Computing
+
+An "air-gapped" system is a computer or network that is physically isolated from unsecured networks, such as the public internet or an unsecured local area network.
+
+Key characteristics of air-gapped systems:
+1. Physical isolation from unsecured networks
+2. No wireless or wired connections to outside networks
+3. Strict controls on data transfer in and out of the system
+4. Often used for highly sensitive information or critical systems
+
+Air-gapped systems are commonly used in:
+- Military and defense applications
+- Critical infrastructure (power grids, water systems)
+- Financial systems handling sensitive transactions
+- Healthcare systems containing protected patient information
+- Industrial control systems
+
+## Section 3: LLAMA Model
+
+The Llama (Large Language Model Meta AI) is a collection of large language models developed by Meta AI. It was designed to be more accessible and efficient than some other large language models.
+
+Features of Llama:
+1. Open weights (under a permissive license)
+2. Available in different sizes (7B, 13B, 70B parameters)
+3. Trained on trillions of tokens
+4. Can be run locally on consumer hardware (with appropriate quantization)
+5. Supports multiple languages and coding tasks
+
+Llama 2 was released in July 2023 as an improved version with better performance, longer context windows, and more extensive training.
+
+## Section 4: FAISS Vector Database
+
+FAISS (Facebook AI Similarity Search) is a library for efficient similarity search and clustering of dense vectors. It was developed by Facebook Research to solve the problem of quickly finding nearest neighbors in high-dimensional spaces.
+
+Key features of FAISS:
+1. Highly optimized for similarity search in vector spaces
+2. Supports both CPU and GPU acceleration
+3. Implements various indexing methods for different accuracy/speed tradeoffs
+4. Can handle billions of vectors efficiently
+5. Provides both exact and approximate nearest neighbor search
+
+FAISS is commonly used in:
+- Recommendation systems
+- Image and video search
+- Document retrieval systems
+- Duplicate detection
+- Clustering large datasets 
